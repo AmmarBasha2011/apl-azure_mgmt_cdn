@@ -1,0 +1,20 @@
+{
+  "name": "azure_mgmt_cdn",
+  "package": "azure-mgmt-cdn",
+  "version": "1.0.0",
+  "title": "مكتبة azure_mgmt_cdn — شبكة توصيل المحتوى للغة APL",
+  "description": "شبكة توصيل المحتوى. كلمات عربية للغة APL تلف حزمة azure.mgmt.cdn.",
+  "entry": "azure_mgmt_cdn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "azure-mgmt-cdn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "azure_mgmt_cdn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-azure_mgmt_cdn"
+}
